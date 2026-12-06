@@ -10,8 +10,9 @@ Standard library only. No network access. The output directory is
 import os
 
 ENTRY = (
-    "I'd spend my last $100 on a picnic for everyone who'd come to "
-    "my funeral, while I'm still alive to eat with them."
+    "I'd spend $97 of my last $100 on fried chicken and lemonade for "
+    "everyone who'd come to my funeral, and keep $3 for the bus home, "
+    "while I'm still alive to eat with them."
 )
 
 

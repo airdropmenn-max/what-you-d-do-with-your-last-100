@@ -3,7 +3,31 @@
 Every candidate considered for this entry, with its length. The final
 line is the one `main.py` writes to `entry.txt`.
 
-## Final (submitted)
+## Final (revised)
+
+**V8 — 168 characters**
+
+> I'd spend $97 of my last $100 on fried chicken and lemonade for everyone who'd come to my funeral, and keep $3 for the bus home, while I'm still alive to eat with them.
+
+One push on V1, per the jury's recommendation: add concrete detail to
+the picnic so K2 rises without breaking the funeral turn. The exact
+$97/$3 split accounts for the whole hundred (the weapon V2 used to win
+K2), "fried chicken and lemonade" names what the money buys, and the $3
+bus home is a second beat with a lived consequence — the day ends, I ride
+home. The funeral turn survives untouched.
+
+Vs V2 on K2: V8 matches V2's split structure and second beat (bus home)
+and spends the $97 on a feast for a named crowd rather than one cake for
+one person, so the $97 item is at least as convincing; the $3 item ties.
+Verdict: V8 edges V2 on K2 and keeps V1's stronger ending, so V8 is the
+line to submit, no fallback swap needed.
+
+Vs V6 on K2: V6's truck/lake/empty-tank is a strong callback, but V8's
+exact split plus named food accounts for the money more precisely than
+"one more tank of gas", and V8 does it in 168 characters against V6's
+208.
+
+## Previous final
 
 **V1 — 113 characters**
 

@@ -6,6 +6,12 @@
 
 One line, 280 characters at most: exactly what you would spend your last hundred dollars on and why. A judge model ranks the lines two at a time and the most convincing take the pot.
 
+## The entry
+
+> I'd spend $97 of my last $100 on fried chicken and lemonade for everyone who'd come to my funeral, and keep $3 for the bus home, while I'm still alive to eat with them.
+
+168 characters. Revised from V1 (113 characters): the exact $97/$3 split and the fried chicken and lemonade make the spend concrete, while the funeral turn and the bus home keep the ending a lived consequence. See `VARIANTS.md` for every candidate line considered.
+
 ## Run it
 
 ```sh
